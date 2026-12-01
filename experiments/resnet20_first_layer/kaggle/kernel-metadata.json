@@ -1,0 +1,16 @@
+{
+  "id": "ssaammm/mhaq-resnet20-first-layer-pilot",
+  "title": "MHAQ ResNet20 First Layer Pilot",
+  "code_file": "pilot.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "pankrzysiu/cifar10-python",
+    "ssaammm/mhaq-resnet20-first-layer-float-base"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}
