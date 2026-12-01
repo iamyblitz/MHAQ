@@ -1,0 +1,37 @@
+{
+  "seed": 42,
+  "base_type": "float",
+  "layer": "features.init_block.conv",
+  "source": {
+    "base_type": "float",
+    "source": "Frozen pretrained pytorchcv resnet20_cifar10 teacher extracted from historical MHAQ v5 final.ckpt; student was NOT converged W1A1",
+    "original_checkpoint_sha256": "da0d12825620afbce50e199bc6e5ee228af746c82cb09640aa8c471868660c52",
+    "weights_sha256": "0f3b282d0024dedb3507dd87c66505ac26593a6a711878ab59083e93a6d3f27f",
+    "state_dict_keys": 128,
+    "previous_fp32_test_accuracy": 0.9389,
+    "student_w1a1_rejected_reason": "target_bits_converged=false; not a verified W1A1 model"
+  },
+  "normalization_mean": [
+    0.4914,
+    0.4822,
+    0.4465
+  ],
+  "normalization_std": [
+    0.247,
+    0.243,
+    0.261
+  ],
+  "calibration_count": 256,
+  "evaluation_count": 1000,
+  "split": "train",
+  "activation_bounds": [
+    -1.9894737005233765,
+    2.130864143371582
+  ],
+  "quantization": "per-output-channel weight minmax; per-tensor input minmax; affine endpoint grids",
+  "script_sha256": "1de1bedebd37dae80637b64e88b9d8d59f0709e416ce23eb0ce8209f4f096241",
+  "device": "Tesla T4",
+  "torch_version": "2.11.0+cu130",
+  "optimizer_steps": 0,
+  "other_quantized_layers_width_checked": "not_applicable_float_base"
+}
